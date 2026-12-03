@@ -121,6 +121,10 @@ For example:
 ```
 ![groups configuration page](images/nextcloud_groups.png)
 
+### Advanced
+
+**Important caveat:** by default attribute for user's displayed name is ```displyedName```, but in some cases you might want to change it to different attribute, like ```first_name``` (as it present in LLDAP user schema). In this case you should enter it like ```firstName```, without underscore. It would work either way, but will break LDAP user search, so you won't see all LDAP users in Accounts page and logs would be littered with bad search filter errors.
+
 ### Expert
 
 Set `Internal Username` to `user_id`. This is needed to that the user ID used by Nextcloud corresponds to the `user_id` field and not the `UUID` field.
